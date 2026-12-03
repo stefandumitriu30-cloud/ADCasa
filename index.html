@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AD Casa – Artigiano Edile · Piemonte, Liguria, Lombardia e Francia</title>
-<meta name="description" content="AD Casa di Dumitriu Alin: ristrutturazioni, posa stufe e camini, Velux, impermeabilizzazioni, pietre e marmi, piastrelle, cartongesso e cappotto. Piemonte, Liguria, Lombardia e Francia.">
+<meta name="description" content="AD Casa di Dumitriu Alin: ristrutturazioni, Velux, impermeabilizzazioni, pietre e marmi, piastrelle, cartongesso e cappotto. Piemonte, Liguria, Lombardia e Francia.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='19' height='19' fill='%238fd14f'/%3E%3Crect x='21' width='19' height='19' fill='%2343b7e0'/%3E%3Crect y='21' width='19' height='19' fill='%236a4fc4'/%3E%3Crect x='21' y='21' width='19' height='19' fill='%2368c7e8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -74,6 +74,7 @@ section{padding:90px 0}
 .sec-head p{color:var(--muted);font-size:17px}
 
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.grid .card:last-child:nth-child(odd){grid-column:1/-1}
 .card-top{display:flex;align-items:center;gap:14px;margin-bottom:10px}
 .card-top .ico{margin-bottom:0}
 .card-top h3{margin:0;font-size:20px}
@@ -231,11 +232,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
         <ul class="list"><li>Ristrutturazione completa di appartamenti e ville</li><li>Rifacimento bagni e cucine</li><li>Demolizioni, rimozioni e smaltimento macerie</li><li>Nuove murature, tramezzi e aperture di vani</li><li>Intonaci, rasature, stucchi e tinteggiature</li><li>Coordinamento con idraulici ed elettricisti</li></ul>
       </article>
       <article class="card reveal">
-        <div class="card-top"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3c1 3 4 4 4 8a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 0-7z"/><path d="M4 21h16"/></svg></div><h3>Posa stufe e camini</h3></div>
-        <p>Installazione sicura e a regola d'arte di sistemi di riscaldamento a legna e pellet.</p>
-        <ul class="list"><li>Posa di stufe a legna e a pellet</li><li>Camini tradizionali e inserti / termocamini</li><li>Canne fumarie interne ed esterne, anche in acciaio inox</li><li>Fori a parete e passaggi a tetto</li><li>Rivestimenti in pietra, mattoni o cartongesso ignifugo</li><li>Basamenti, piani e cappe in muratura</li></ul>
-      </article>
-      <article class="card reveal">
         <div class="card-top"><div class="ico"><svg viewBox="0 0 24 24"><path d="M2 12L12 4l10 8"/><path d="M4 11v9h16v-9"/><path d="M9 13h6v4H9z"/></svg></div><h3>Posa Velux e lucernari</h3></div>
         <p>Più luce e aria in mansarde e sottotetti, con posa a tenuta d'acqua.</p>
         <ul class="list"><li>Finestre per tetti Velux, nuove o in sostituzione</li><li>Lucernari fissi e apribili</li><li>Apertura del tetto e raccordi di tenuta</li><li>Rifiniture interne: spallette, intonaco, cartongesso</li><li>Tende, oscuranti e motorizzazioni</li><li>Uscite sul tetto e abbaini</li></ul>
@@ -283,7 +279,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
       </ul>
     </div>
     <div class="stats reveal">
-      <div class="stat"><b>8 specialità</b><span>dalla muratura alle finiture</span></div>
+      <div class="stat"><b>7 specialità</b><span>dalla muratura alle finiture</span></div>
       <div class="stat"><b>Preventivo gratis</b><span>sopralluogo senza impegno</span></div>
       <div class="stat"><b>Lavoro artigiano</b><span>eseguito di persona</span></div>
       <div class="stat"><b>4 regioni</b><span>Piemonte, Liguria, Lombardia, Francia</span></div>
@@ -344,7 +340,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
         </div>
         <div><label for="s">Servizio</label>
           <select id="s">
-            <option>Ristrutturazione generale</option><option>Posa stufe e camini</option>
+            <option>Ristrutturazione generale</option>
             <option>Posa Velux e lucernari</option><option>Impermeabilizzazioni</option>
             <option>Posa pietre e marmi</option><option>Posa piastrelle e prefiniti</option>
             <option>Lavori in cartongesso</option><option>Rivestimento a cappotto</option><option>Altro</option>
