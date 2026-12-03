@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AD Casa – Artigiano Edile · Piemonte, Liguria, Lombardia e Francia</title>
-<meta name="description" content="AD Casa di Dumitriu Alin: ristrutturazioni, Velux, impermeabilizzazioni, pietre e marmi, piastrelle, cartongesso e cappotto. Piemonte, Liguria, Lombardia e Francia.">
+<meta name="description" content="AD Casa di Dumitriu Alin: ristrutturazioni, Velux, impermeabilizzazioni, pietre e marmi, piastrelle, cartongesso, cappotto, vespai aerati e trattamento dell'umidità di risalita. Piemonte, Liguria, Lombardia e Francia.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='19' height='19' fill='%238fd14f'/%3E%3Crect x='21' width='19' height='19' fill='%2343b7e0'/%3E%3Crect y='21' width='19' height='19' fill='%236a4fc4'/%3E%3Crect x='21' y='21' width='19' height='19' fill='%2368c7e8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -97,12 +97,17 @@ section{padding:90px 0}
 .ico svg{width:28px;height:28px;stroke:var(--navy);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .card h3{font-size:18px;font-weight:700;color:var(--navy);margin-bottom:8px;line-height:1.3}
 .card p{font-size:14.5px;color:var(--muted)}
+.card .extra{margin-top:14px;padding:10px 14px;background:var(--bg);border-radius:10px;font-size:13.5px;font-weight:600;color:var(--blue)}
 
 /* Why */
 .why{background:#fff}
 .why .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .why h2{font-size:clamp(28px,3.4vw,38px);font-weight:800;color:var(--navy);line-height:1.2;margin:8px 0 18px}
 .why p{color:var(--muted);margin-bottom:24px}
+.person{display:inline-flex;align-items:center;gap:12px;background:var(--bg);border-radius:var(--radius);padding:14px 20px 14px 16px;border-left:4px solid var(--lime);margin-bottom:26px}
+.person .av{flex:none;width:46px;height:46px;border-radius:50%;background:var(--navy);color:var(--lime);display:flex;align-items:center;justify-content:center;font-weight:800}
+.person b{display:block;color:var(--navy);font-size:16px;line-height:1.2}
+.person small{color:var(--muted);font-size:13px;font-weight:600}
 .checks{list-style:none;display:grid;gap:14px}
 .checks li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
 .checks li::before{content:"✓";flex:none;width:26px;height:26px;border-radius:50%;background:var(--lime);color:var(--navy);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px}
@@ -239,7 +244,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
       <article class="card reveal">
         <div class="card-top"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></svg></div><h3>Impermeabilizzazioni</h3></div>
         <p>Soluzioni contro infiltrazioni e umidità per tetti, terrazzi e interrati.</p>
-        <ul class="list"><li>Terrazzi e balconi con guaine liquide o bituminose</li><li>Tetti piani e coperture</li><li>Fondazioni, muri contro terra e scantinati</li><li>Box doccia e bagni (sotto piastrella)</li><li>Ripristino di frontalini e gocciolatoi</li><li>Trattamenti contro umidità di risalita</li></ul>
+        <ul class="list"><li>Terrazzi e balconi con guaine liquide o bituminose</li><li>Tetti piani e coperture</li><li>Fondazioni, muri contro terra e scantinati</li><li>Box doccia e bagni (sotto piastrella)</li><li>Ripristino di frontalini e gocciolatoi</li><li>Sigillature di giunti, lattonerie e scossaline</li></ul>
       </article>
       <article class="card reveal">
         <div class="card-top"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 18l4-10 5 4 3-6 4 12z"/><path d="M3 21h18"/></svg></div><h3>Posa pietre e marmi</h3></div>
@@ -261,6 +266,18 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
         <p>Isolamento termico per ridurre i consumi e aumentare il comfort tutto l'anno.</p>
         <ul class="list"><li>Cappotto esterno in EPS, grafite, lana di roccia o sughero</li><li>Cappotto interno dove non si può intervenire fuori</li><li>Rasatura armata e finitura colorata</li><li>Isolamento di sottotetti e solai</li><li>Correzione dei ponti termici (balconi, pilastri)</li><li>Interventi adatti a pratiche di bonus edilizi</li></ul>
       </article>
+      <article class="card reveal">
+        <div class="card-top"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M3 16h18"/><path d="M5 16a2 2 0 0 1 4 0"/><path d="M10 16a2 2 0 0 1 4 0"/><path d="M15 16a2 2 0 0 1 4 0"/><path d="M3 12h18"/><path d="M6 8l6-4 6 4"/></svg></div><h3>Vespai aerati</h3></div>
+        <p>Il vespaio aerato crea una camera d'aria ventilata sotto il pavimento del piano terra: l'umidità del terreno non sale più verso pavimenti e muri, e si riduce anche la presenza di gas radon.</p>
+        <ul class="list"><li>Sopralluogo e verifica di umidità e quote esistenti</li><li>Demolizione del vecchio pavimento e del sottofondo</li><li>Scavo, livellamento e magrone di pulizia</li><li>Posa di casseri a perdere in plastica (igloo / cupolex)</li><li>Getto di calcestruzzo con rete elettrosaldata</li><li>Bocchette e tubi di aerazione verso l'esterno</li><li>Isolamento termico e massetto sopra il vespaio</li><li>Nuovo pavimento finito, pronto da vivere</li></ul>
+        <p class="extra">Ideale per case a piano terra, taverne, cantine, garage e nuove costruzioni o ampliamenti.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card-top"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 21V5h16v16"/><path d="M4 15h16"/><path d="M8 21v-3"/><path d="M12 21v-5"/><path d="M16 21v-3"/><path d="M12 9c1 1.2 1.6 2 1.6 2.6a1.6 1.6 0 0 1-3.2 0c0-.6.6-1.4 1.6-2.6z"/></svg></div><h3>Trattamento muri contro l'umidità di risalita</h3></div>
+        <p>L'acqua del terreno sale nei muri per capillarità e porta macchie, muffa, salnitro e intonaci che si sfaldano. Interveniamo sulla causa, non solo sull'effetto, per un risultato che dura nel tempo.</p>
+        <ul class="list"><li>Diagnosi con misurazione dell'umidità nella muratura</li><li>Rimozione degli intonaci ammalorati fino a circa 1 m sopra la zona bagnata</li><li>Barriera chimica: iniezioni di resine o creme silaniche alla base del muro</li><li>Taglio meccanico della muratura con inserimento di guaina, dove possibile</li><li>Trattamento antisale contro salnitro ed efflorescenze</li><li>Intonaci deumidificanti macroporosi traspiranti</li><li>Finitura con rasanti e pitture traspiranti ai silicati o calce</li><li>Trattamento antimuffa e consigli per una corretta aerazione</li></ul>
+        <p class="extra">Adatto a case storiche, muri in pietra o mattoni, seminterrati, cantine e pareti a piano terra.</p>
+      </article>
     </div>
   </div>
 </section>
@@ -270,7 +287,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
     <div class="reveal">
       <span class="eyebrow" style="color:var(--blue)">CHI SIAMO</span>
       <h2>Un artigiano di fiducia, vicino a te</h2>
-      <p>AD Casa è l'impresa artigiana di Dumitriu Alin, con sede a Villanova Canavese. Seguiamo ogni lavoro di persona, con attenzione ai dettagli e rispetto per la tua casa e i tuoi tempi.</p>
+      <p>AD Casa è l'impresa artigiana di Alin Dumitriu, con sede a Villanova Canavese. Seguiamo ogni lavoro di persona, con attenzione ai dettagli e rispetto per la tua casa e i tuoi tempi.</p>
+      <div class="person"><span class="av">AD</span><div><b>Alin Dumitriu</b><small>Titolare</small></div></div>
       <ul class="checks">
         <li>Sopralluogo e preventivo gratuiti, chiari e senza sorprese</li>
         <li>Un unico referente per tutto il cantiere</li>
@@ -279,7 +297,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
       </ul>
     </div>
     <div class="stats reveal">
-      <div class="stat"><b>7 specialità</b><span>dalla muratura alle finiture</span></div>
+      <div class="stat"><b>9 specialità</b><span>dalla muratura alle finiture</span></div>
       <div class="stat"><b>Preventivo gratis</b><span>sopralluogo senza impegno</span></div>
       <div class="stat"><b>Lavoro artigiano</b><span>eseguito di persona</span></div>
       <div class="stat"><b>4 regioni</b><span>Piemonte, Liguria, Lombardia, Francia</span></div>
@@ -343,7 +361,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
             <option>Ristrutturazione generale</option>
             <option>Posa Velux e lucernari</option><option>Impermeabilizzazioni</option>
             <option>Posa pietre e marmi</option><option>Posa piastrelle e prefiniti</option>
-            <option>Lavori in cartongesso</option><option>Rivestimento a cappotto</option><option>Altro</option>
+            <option>Lavori in cartongesso</option><option>Rivestimento a cappotto</option><option>Vespaio aerato</option><option>Umidità di risalita nei muri</option><option>Altro</option>
           </select></div>
         <div><label for="z">Località del lavoro</label><input id="z" placeholder="Es. Ivrea, Sanremo, Milano, Nizza…"></div>
         <div><label for="m">Messaggio</label><textarea id="m" placeholder="Cosa vorresti fare, metri quadri indicativi, tempistiche…"></textarea></div>
