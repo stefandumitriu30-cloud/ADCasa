@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AD Casa – Artigiano Edile a Villanova Canavese (TO)</title>
-<meta name="description" content="AD Casa di Dumitriu Alin: ristrutturazioni, posa stufe e camini, Velux, impermeabilizzazioni, pietre e marmi, piastrelle, cartongesso e cappotto. Villanova Canavese e provincia di Torino.">
+<title>AD Casa – Artigiano Edile · Piemonte, Liguria, Lombardia e Francia</title>
+<meta name="description" content="AD Casa di Dumitriu Alin: ristrutturazioni, posa stufe e camini, Velux, impermeabilizzazioni, pietre e marmi, piastrelle, cartongesso e cappotto. Piemonte, Liguria, Lombardia e Francia.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='19' height='19' fill='%238fd14f'/%3E%3Crect x='21' width='19' height='19' fill='%2343b7e0'/%3E%3Crect y='21' width='19' height='19' fill='%236a4fc4'/%3E%3Crect x='21' y='21' width='19' height='19' fill='%2368c7e8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -73,7 +73,20 @@ section{padding:90px 0}
 .sec-head h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;color:var(--navy);line-height:1.2;margin-bottom:12px}
 .sec-head p{color:var(--muted);font-size:17px}
 
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card-top{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.card-top .ico{margin-bottom:0}
+.card-top h3{margin:0;font-size:20px}
+.list{list-style:none;margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
+.list li{position:relative;padding-left:20px;font-size:14.5px;line-height:1.45}
+.list li::before{content:'';position:absolute;left:0;top:7px;width:9px;height:9px;border-radius:2px;background:var(--lime)}
+.zones{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.zone{background:#fff;border-radius:var(--radius);padding:26px 22px;box-shadow:0 4px 18px rgba(11,42,99,.07);position:relative;overflow:hidden}
+.zone::after{content:'';position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:var(--mint);opacity:.6}
+.zone .flag{font-size:28px}
+.zone h3{color:var(--navy);font-size:20px;margin:8px 0 6px;position:relative;z-index:1}
+.zone p{color:var(--muted);font-size:14.5px;position:relative;z-index:1}
+.zone.home{background:var(--navy);color:#fff}.zone.home h3{color:var(--lime)}.zone.home p{color:#cfe0fb}.zone.home::after{background:var(--violet)}
 .card{background:#fff;border-radius:var(--radius);padding:28px 22px;box-shadow:0 4px 18px rgba(11,42,99,.07);border-top:5px solid var(--sky);transition:transform .2s,box-shadow .2s}
 .card:nth-child(4n+2){border-top-color:var(--lime)}
 .card:nth-child(4n+3){border-top-color:var(--violet)}
@@ -145,7 +158,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
 .reveal.on{opacity:1;transform:none}
 
 @media (max-width:960px){
-  .grid,.steps{grid-template-columns:repeat(2,1fr)}
+  .grid{grid-template-columns:1fr}
+  .steps,.zones{grid-template-columns:repeat(2,1fr)}
   .hero .wrap,.why .wrap,.contact-grid{grid-template-columns:1fr}
   .hero-logo{margin:0 auto;max-width:260px}
 }
@@ -158,7 +172,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
   section{padding:64px 0}
 }
 @media (max-width:520px){
-  .grid,.steps,.stats,.row2{grid-template-columns:1fr}
+  .steps,.stats,.row2,.zones,.list{grid-template-columns:1fr}
   .hero .wrap{padding-top:56px;padding-bottom:64px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
@@ -176,6 +190,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
     <ul id="menu">
       <li><a href="#servizi">Servizi</a></li>
       <li><a href="#perche">Chi siamo</a></li>
+      <li><a href="#zone">Zone</a></li>
       <li><a href="#come">Come lavoriamo</a></li>
       <li><a href="#contatti">Contatti</a></li>
     </ul>
@@ -187,9 +202,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
 <section class="hero" style="padding:0">
   <div class="wrap">
     <div>
-      <span class="eyebrow">ARTIGIANO EDILE · CANAVESE</span>
+      <span class="eyebrow">ARTIGIANO EDILE · ITALIA E FRANCIA</span>
       <h1>La tua casa, <em>rinnovata</em> con cura artigianale.</h1>
-      <p>Ristrutturazioni complete e lavori edili su misura a Villanova Canavese, Torino e dintorni. Un solo referente, dal sopralluogo alla consegna.</p>
+      <p>Ristrutturazioni complete e lavori edili su misura in Piemonte, Liguria, Lombardia e Francia. Un solo referente, dal sopralluogo alla consegna.</p>
       <div class="ctas">
         <a href="#contatti" class="btn btn-lime">Richiedi un preventivo gratuito</a>
         <a href="#servizi" class="btn btn-ghost">Scopri i servizi</a>
@@ -211,44 +226,44 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
     </div>
     <div class="grid">
       <article class="card reveal">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div>
-        <h3>Ristrutturazioni generali</h3>
-        <p>Interventi completi su appartamenti e case: demolizioni, murature, impianti coordinati e finiture.</p>
+        <div class="card-top"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div><h3>Ristrutturazioni generali</h3></div>
+        <p>Rinnoviamo appartamenti, case e locali commerciali, dal singolo ambiente all'intero edificio.</p>
+        <ul class="list"><li>Ristrutturazione completa di appartamenti e ville</li><li>Rifacimento bagni e cucine</li><li>Demolizioni, rimozioni e smaltimento macerie</li><li>Nuove murature, tramezzi e aperture di vani</li><li>Intonaci, rasature, stucchi e tinteggiature</li><li>Coordinamento con idraulici ed elettricisti</li></ul>
       </article>
       <article class="card reveal">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3c1 3 4 4 4 8a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 0-7z"/><path d="M4 21h16"/></svg></div>
-        <h3>Posa stufe e camini</h3>
-        <p>Installazione di stufe a legna e pellet, camini e canne fumarie, a regola d'arte e in sicurezza.</p>
+        <div class="card-top"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3c1 3 4 4 4 8a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 0-7z"/><path d="M4 21h16"/></svg></div><h3>Posa stufe e camini</h3></div>
+        <p>Installazione sicura e a regola d'arte di sistemi di riscaldamento a legna e pellet.</p>
+        <ul class="list"><li>Posa di stufe a legna e a pellet</li><li>Camini tradizionali e inserti / termocamini</li><li>Canne fumarie interne ed esterne, anche in acciaio inox</li><li>Fori a parete e passaggi a tetto</li><li>Rivestimenti in pietra, mattoni o cartongesso ignifugo</li><li>Basamenti, piani e cappe in muratura</li></ul>
       </article>
       <article class="card reveal">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M2 12L12 4l10 8"/><rect x="9" y="9" width="6" height="5" transform="skewX(-10)"/><path d="M4 11v9h16v-9"/></svg></div>
-        <h3>Posa Velux e lucernari</h3>
-        <p>Finestre per tetti e lucernari per portare luce e aria nei sottotetti e nelle mansarde.</p>
+        <div class="card-top"><div class="ico"><svg viewBox="0 0 24 24"><path d="M2 12L12 4l10 8"/><path d="M4 11v9h16v-9"/><path d="M9 13h6v4H9z"/></svg></div><h3>Posa Velux e lucernari</h3></div>
+        <p>Più luce e aria in mansarde e sottotetti, con posa a tenuta d'acqua.</p>
+        <ul class="list"><li>Finestre per tetti Velux, nuove o in sostituzione</li><li>Lucernari fissi e apribili</li><li>Apertura del tetto e raccordi di tenuta</li><li>Rifiniture interne: spallette, intonaco, cartongesso</li><li>Tende, oscuranti e motorizzazioni</li><li>Uscite sul tetto e abbaini</li></ul>
       </article>
       <article class="card reveal">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/><path d="M4 20l16-16"/></svg></div>
-        <h3>Impermeabilizzazioni</h3>
-        <p>Guaine e trattamenti per tetti, terrazzi, balconi e fondazioni contro infiltrazioni e umidità.</p>
+        <div class="card-top"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></svg></div><h3>Impermeabilizzazioni</h3></div>
+        <p>Soluzioni contro infiltrazioni e umidità per tetti, terrazzi e interrati.</p>
+        <ul class="list"><li>Terrazzi e balconi con guaine liquide o bituminose</li><li>Tetti piani e coperture</li><li>Fondazioni, muri contro terra e scantinati</li><li>Box doccia e bagni (sotto piastrella)</li><li>Ripristino di frontalini e gocciolatoi</li><li>Trattamenti contro umidità di risalita</li></ul>
       </article>
       <article class="card reveal">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 18l4-10 5 4 3-6 4 12z"/><path d="M3 21h18"/></svg></div>
-        <h3>Posa pietre e marmi</h3>
-        <p>Pavimenti, scale, soglie e rivestimenti in pietra naturale e marmo, interni ed esterni.</p>
+        <div class="card-top"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 18l4-10 5 4 3-6 4 12z"/><path d="M3 21h18"/></svg></div><h3>Posa pietre e marmi</h3></div>
+        <p>Lavorazioni in pietra naturale per interni ed esterni, con finiture su misura.</p>
+        <ul class="list"><li>Pavimenti in marmo, granito e pietra naturale</li><li>Scale, gradini, soglie e davanzali</li><li>Rivestimenti di facciate e muri in pietra</li><li>Muretti, recinzioni e bordure da giardino</li><li>Pavimentazioni esterne, cortili e vialetti</li><li>Lucidatura e levigatura di pavimenti esistenti</li></ul>
       </article>
       <article class="card reveal">
-        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/></svg></div>
-        <h3>Posa piastrelle e prefiniti</h3>
-        <p>Pavimenti e rivestimenti in ceramica, gres e grandi formati; parquet e pavimenti prefiniti.</p>
+        <div class="card-top"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 3h8v8H3z"/><path d="M13 3h8v8h-8z"/><path d="M3 13h8v8H3z"/><path d="M13 13h8v8h-8z"/></svg></div><h3>Posa piastrelle e prefiniti</h3></div>
+        <p>Pavimenti e rivestimenti precisi, dalla ceramica classica ai grandi formati.</p>
+        <ul class="list"><li>Gres porcellanato, ceramica e grandi formati</li><li>Rivestimenti di bagni e cucine</li><li>Posa su pavimento esistente (sovrapposizione)</li><li>Massetti, autolivellanti e sottofondi</li><li>Parquet e pavimenti prefiniti in legno</li><li>Laminati, LVT/SPC e battiscopa</li></ul>
       </article>
       <article class="card reveal">
-        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16"/><path d="M9 4v16M15 4v16M3 12h18"/></svg></div>
-        <h3>Lavori in cartongesso</h3>
-        <p>Pareti divisorie, controsoffitti, velette, nicchie e contropareti con isolamento.</p>
+        <div class="card-top"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 4h18v16H3z"/><path d="M9 4v16"/><path d="M15 4v16"/><path d="M3 12h18"/></svg></div><h3>Lavori in cartongesso</h3></div>
+        <p>Spazi nuovi e funzionali in poco tempo, senza opere pesanti.</p>
+        <ul class="list"><li>Pareti divisorie e contropareti</li><li>Controsoffitti lisci, ribassati e a quadrotti</li><li>Velette con illuminazione LED</li><li>Nicchie, librerie e mobili su misura in cartongesso</li><li>Isolamento termico e acustico in intercapedine</li><li>Cartongesso idrorepellente e ignifugo</li></ul>
       </article>
       <article class="card reveal">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21V9l9-6 9 6v12"/><path d="M7 21V11h10v10"/><path d="M7 15h10M7 18h10"/></svg></div>
-        <h3>Rivestimenti a cappotto</h3>
-        <p>Isolamento termico esterno per ridurre i consumi e migliorare il comfort della casa.</p>
+        <div class="card-top"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21V9l9-6 9 6v12"/><path d="M7 21V11h10v10"/><path d="M7 15h10"/><path d="M7 18h10"/></svg></div><h3>Rivestimenti a cappotto</h3></div>
+        <p>Isolamento termico per ridurre i consumi e aumentare il comfort tutto l'anno.</p>
+        <ul class="list"><li>Cappotto esterno in EPS, grafite, lana di roccia o sughero</li><li>Cappotto interno dove non si può intervenire fuori</li><li>Rasatura armata e finitura colorata</li><li>Isolamento di sottotetti e solai</li><li>Correzione dei ponti termici (balconi, pilastri)</li><li>Interventi adatti a pratiche di bonus edilizi</li></ul>
       </article>
     </div>
   </div>
@@ -264,14 +279,30 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
         <li>Sopralluogo e preventivo gratuiti, chiari e senza sorprese</li>
         <li>Un unico referente per tutto il cantiere</li>
         <li>Pulizia e ordine durante e dopo i lavori</li>
-        <li>Lavoriamo in Canavese e in provincia di Torino</li>
+        <li>Lavoriamo in Piemonte, Liguria, Lombardia e Francia</li>
       </ul>
     </div>
     <div class="stats reveal">
       <div class="stat"><b>8 specialità</b><span>dalla muratura alle finiture</span></div>
       <div class="stat"><b>Preventivo gratis</b><span>sopralluogo senza impegno</span></div>
       <div class="stat"><b>Lavoro artigiano</b><span>eseguito di persona</span></div>
-      <div class="stat"><b>Zona Torino</b><span>Canavese e dintorni</span></div>
+      <div class="stat"><b>4 regioni</b><span>Piemonte, Liguria, Lombardia, Francia</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="zone" class="why" style="background:var(--bg)">
+  <div class="wrap" style="display:block">
+    <div class="sec-head reveal">
+      <span class="eyebrow">ZONE DI INTERVENTO</span>
+      <h2>Lavoriamo in Piemonte, Liguria, Lombardia e Francia</h2>
+      <p>Partiamo da Villanova Canavese e ci spostiamo dove serve: case, seconde case e cantieri anche lontano dalla sede.</p>
+    </div>
+    <div class="zones">
+      <div class="zone home reveal"><div class="flag">📍</div><h3>Piemonte</h3><p>Sede a Villanova Canavese. Torino e provincia, Canavese, Valli di Lanzo e tutto il Piemonte.</p></div>
+      <div class="zone reveal"><div class="flag">🌊</div><h3>Liguria</h3><p>Riviera di Ponente e di Levante: case al mare, seconde case e appartamenti.</p></div>
+      <div class="zone reveal"><div class="flag">🏙️</div><h3>Lombardia</h3><p>Milano e province lombarde, per privati, condomini e attività commerciali.</p></div>
+      <div class="zone reveal"><div class="flag">🇫🇷</div><h3>Francia</h3><p>Cantieri oltreconfine, in particolare nel sud-est della Francia e in Costa Azzurra.</p></div>
     </div>
   </div>
 </section>
@@ -318,7 +349,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
             <option>Posa pietre e marmi</option><option>Posa piastrelle e prefiniti</option>
             <option>Lavori in cartongesso</option><option>Rivestimento a cappotto</option><option>Altro</option>
           </select></div>
-        <div><label for="m">Messaggio</label><textarea id="m" placeholder="Dove si trova l'immobile, cosa vorresti fare, tempistiche…"></textarea></div>
+        <div><label for="z">Località del lavoro</label><input id="z" placeholder="Es. Ivrea, Sanremo, Milano, Nizza…"></div>
+        <div><label for="m">Messaggio</label><textarea id="m" placeholder="Cosa vorresti fare, metri quadri indicativi, tempistiche…"></textarea></div>
         <button class="btn" type="submit">Invia su WhatsApp</button>
         <p class="note">Il messaggio si apre su WhatsApp, pronto da inviare. Nessun dato viene salvato su questo sito.</p>
       </form>
@@ -346,7 +378,7 @@ document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', ()
 document.getElementById('quote').addEventListener('submit', e => {
   e.preventDefault();
   const v = id => document.getElementById(id).value.trim();
-  const txt = `Buongiorno, sono ${v('n')} (tel. ${v('t')}).\nVorrei un preventivo per: ${v('s')}.\n${v('m')}`;
+  const txt = `Buongiorno, sono ${v('n')} (tel. ${v('t')}).\nVorrei un preventivo per: ${v('s')}.\nLocalità: ${v('z')}\n${v('m')}`;
   window.open('https://wa.me/393288451127?text=' + encodeURIComponent(txt), '_blank', 'noopener');
 });
 const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('on'); io.unobserve(x.target); } }), {threshold: .12}) : null;
